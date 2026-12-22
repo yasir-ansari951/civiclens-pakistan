@@ -1,3 +1,5 @@
+> Historical 14-article pilot. See README.md for the expanded library and bilingual evaluation. Select the 2024 pilot in Evaluation to reproduce this view.
+
 # One-minute project overview
 
 **CivicLens Pakistan** is a class project that tests whether combining traditional BM25 retrieval and dense LLM embeddings can find relevant constitutional articles from ordinary-language questions. It then optionally sends the top retrieved article summaries to a Gemini model. The interface keeps the article citation, summary, score, and official PDF link beside the answer.

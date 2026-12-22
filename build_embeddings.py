@@ -4,6 +4,10 @@ from config import DATA_PATH, VECTOR_PATH, EMBED_MODEL
 from embeddings import embed_text
 
 def main():
+    import sys
+    from config import GEMINI_API_KEY
+    if "--optional" in sys.argv and not GEMINI_API_KEY:
+        return
     docs=json.loads(DATA_PATH.read_text(encoding="utf-8"))["documents"]
     saved={}
     if VECTOR_PATH.exists():

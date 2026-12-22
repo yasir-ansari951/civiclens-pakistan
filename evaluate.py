@@ -2,7 +2,8 @@
 import csv,json,math
 from pathlib import Path
 from config import QUERY_PATH,ROOT,GEMINI_API_KEY
-from retrieval import RETRIEVER
+from retrieval import Retriever
+RETRIEVER = Retriever(pilot=True)
 
 def score(ranked,relevant,k=5):
     ids=[x["id"] for x in ranked[:k]]; hits=[int(x in relevant) for x in ids]

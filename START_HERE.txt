@@ -8,7 +8,7 @@ CIVICLENS PAKISTAN  /  CHAT EDITION
    then python3 server.py --open
 3. Choose an example or click + and select sample_notes.txt.
    Ask "Where is the workshop?" Expand Sources to inspect the matching text.
-4. Open Evaluation to explore the included BM25 results. Click a bar to inspect a query.
+4. Open Evaluation for the bilingual collection or select the 2024 pilot. Click a bar to inspect a query.
 
 Optional Gemini features
 Copy .env.example to .env and replace the placeholder with your own Gemini key.

@@ -28,5 +28,5 @@
       ]
     }
   ],
-  "buildCommand": "python3 build_embeddings.py"
+  "buildCommand": "python3 prepare.py && python3 build_embeddings.py --optional"
 }

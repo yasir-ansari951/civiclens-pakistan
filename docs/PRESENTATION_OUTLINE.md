@@ -1,3 +1,5 @@
+> Historical 14-article pilot. See README.md for the expanded library and bilingual evaluation. Select the 2024 pilot in Evaluation to reproduce this view.
+
 # CivicLens class presentation outline
 
 1. **Title and team** — CivicLens Pakistan; course, instructor, actual team names.

@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CivicLens · Research desk</title><link rel="stylesheet" href="/style.css"><script defer src="/browser.js"></script><script defer src="/app.js"></script></head>
 <body>
 <aside>
-<div class="row brand"><b class="logo">◈</b>CivicLens<button id="close" title="Collapse sidebar">◧</button></div>
+<div class="row brand"><b class="logo">☾</b>CivicLens<button id="close" title="Collapse sidebar">◧</button></div>
 <button id="new">＋　New chat</button>
-<button id="library">▤　Article library</button><button id="eval">▥　Evaluation</button>
+<button id="library">▤　Article library</button><button id="saved">☆　Saved articles</button><button id="eval">▥　Evaluation</button>
 <input id="filter" type="search" placeholder="Search chats" aria-label="Search chats">
 <h4>Chat history</h4><nav></nav>
 <button id="theme">☼　Light mode</button>
@@ -24,7 +24,7 @@
 <select id="method" aria-label="Retrieval method"><option value="bm25">BM25</option><option value="dense">Dense</option><option value="hybrid">Hybrid</option></select>
 <label title="Include the previous question from this source"><input type="checkbox" id="follow">Follow-up</label>
 <label title="Send question and retrieved passages to Gemini"><input type="checkbox" id="ai">Gemini</label>
-<button id="send" title="Send message">↑</button></div>
+<button aria-label="Send" id="send" title="Send message">↑</button></div>
 </form>
 <small id="hint"></small></div>
 </section>

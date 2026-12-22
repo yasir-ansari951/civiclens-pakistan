@@ -1,14 +1,24 @@
 [
   {
-    "source_id":"PAKISTAN-CODE-CONSTITUTION-2024-26A",
-    "title":"Constitution of the Islamic Republic of Pakistan (Thirteenth Edition)",
-    "version_note":"Front page says amended up to the Twenty-sixth Amendment; 2024 edition.",
-    "publication_date":"2024-10-24",
-    "publisher":"Government of Pakistan, Ministry of Law and Justice",
-    "official_pdf":"https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
-    "official_portal":"https://pakistancode.gov.pk/english/Rki82H.php",
-    "included_records":"Selected Articles 10A, 11, 14, 15, 16, 18, 19, 19A, 23, 25, 25A, 77, 175, 184",
-    "text_handling":"Bundled passages are project-written plain-language summaries. Confirm the official PDF and Gazette before relying on any legal detail.",
-    "access_date":"2026-12-21"
+    "source_id": "PAKISTAN-CODE-CONSTITUTION-2024-26A",
+    "title": "Constitution of the Islamic Republic of Pakistan (Thirteenth Edition)",
+    "version_note": "Archived pilot only. The official URL now serves a different edition.",
+    "publication_date": "2024-10-24",
+    "publisher": "Government of Pakistan, Ministry of Law and Justice",
+    "official_pdf": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+    "official_portal": "https://pakistancode.gov.pk/english/Rki82H.php",
+    "included_records": "Selected Articles 10A, 11, 14, 15, 16, 18, 19, 19A, 23, 25, 25A, 77, 175, 184",
+    "text_handling": "Bundled passages are project-written plain-language summaries. Confirm the official PDF and Gazette before relying on any legal detail.",
+    "access_date": "2026-12-21"
+  },
+  {
+    "dataset_name": "CivicLens Pakistan Constitutional Snapshot",
+    "dataset_version": "27th Amendment (2025)",
+    "jurisdiction": "Pakistan (federal constitution)",
+    "source_title": "Constitution of the Islamic Republic of Pakistan",
+    "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+    "source_owner": "Pakistan Code, Ministry of Law and Justice, Government of Pakistan",
+    "source_notice": "Study summaries. PDF page numbers refer to the linked 176-page version. Check the Gazette for changes.",
+    "sha256": "bd0caf96b8ea2b257e7dd5d70684fba71b70e41e7c64720314d9ba619b4009e9"
   }
 ]

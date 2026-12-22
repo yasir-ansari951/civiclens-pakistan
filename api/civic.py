@@ -3,7 +3,7 @@ import csv,json,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from http.server import BaseHTTPRequestHandler
-from server import AI,CSV,extract,route,RETRIEVER,Retriever,answer,localize,expand
+from server import AI,CSV,extract,route,RETRIEVER,Retriever,answer,localize
 from urllib.parse import urlsplit,unquote
 from config import ROOT
 
@@ -32,14 +32,13 @@ class handler(BaseHTTPRequestHandler):
             q=b['query'].strip()
             if not 0<len(q)<=2000: raise ValueError('Enter a shorter question.')
             previous=b.get('previous','')[:2000]
-            query=q+' '+q+' '+previous if previous else q
             lang=b.get('lang','en')
             docs=b.get('docs')
             if docs:
                 docs=[dict(id='D'+str(i+1),citation=d['citation'][:160],text=d['text'][:5000],printed_page=str(d['printed_page'])[:8],source_url='') for i,d in enumerate(docs[:1500])]
             engine=Retriever(docs) if docs else RETRIEVER
             method='bm25' if docs else b.get('method','bm25')
-            results=localize(engine.search(query if docs else expand(query),method,5),lang)
+            results=localize(engine.chat_search(q, previous, method, 5),lang)
             msg=notice=None
             if AI and b.get('generate') and results:
                 msg,notice=answer(q,results,previous,lang)

@@ -4,7 +4,7 @@ import os
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "data" / "legal_chunks.json"
 QUERY_PATH = ROOT / "data" / "queries.json"
-VECTOR_PATH = ROOT / "data" / "dense_index.json"
+VECTOR_PATH = ROOT / "data" / "live_index.json"
 STATIC_PATH = ROOT / "static" / "index.html"
 
 def load_env():

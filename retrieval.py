@@ -11,14 +11,17 @@ def unit(v):
     return [x/n for x in v]
 
 class Retriever:
-    def __init__(self, documents=None):
-        payload=json.loads(DATA_PATH.read_text(encoding="utf-8")); self.meta={k:v for k,v in payload.items() if k!="documents"}; self.docs=payload["documents"] if documents is None else documents
+    def __init__(self, documents=None, *, pilot=False):
+        data_path = DATA_PATH.with_name("pilot.json") if pilot else DATA_PATH
+        vector_path = VECTOR_PATH.with_name("dense_index.json") if pilot else VECTOR_PATH
+        self.is_upload = documents is not None
+        payload=json.loads(data_path.read_text(encoding="utf-8")); self.meta={k:v for k,v in payload.items() if k!="documents"}; self.docs=payload["documents"] if documents is None else documents
         self.tokens=[tokenize(d["citation"]+" "+d.get("topic","")+" "+d["text"]) for d in self.docs]
         self.N=len(self.docs); self.avgdl=sum(map(len,self.tokens))/max(1,self.N); self.df=Counter(t for row in self.tokens for t in set(row))
         self.vectors={}; self.vector_model=None
-        if documents is None and VECTOR_PATH.exists():
+        if documents is None and vector_path.exists():
             try:
-                v=json.loads(VECTOR_PATH.read_text(encoding="utf-8")); self.vector_model=v.get("model")
+                v=json.loads(vector_path.read_text(encoding="utf-8")); self.vector_model=v.get("model")
                 from config import EMBED_MODEL
                 from hashlib import sha256
                 if self.vector_model == EMBED_MODEL and all(
@@ -27,6 +30,27 @@ class Retriever:
                     for d in self.docs):
                     self.vectors=v["vectors"]
             except (ValueError,KeyError): pass
+
+    def chat_search(self, question, previous="", method="bm25", k=5):
+        """Apply chat-specific rules separately from the raw IR benchmark."""
+        from language import expand
+        query = f"{question} {question} {previous}" if previous else question
+        if self.is_upload:
+            return self.search(query, "bm25", k)
+
+        # A new citation takes priority over an earlier follow-up topic.
+        number = r"\d+(?:[-–][a-z]|[a-z]|\s*[-–]\s*[a-z])?\b"
+        pattern = rf"\b(?:articles?|art\.?|dafa)\s*({number}(?:\s*(?:,|and\b|aur\b|&)\s*{number})*)"
+        for text in (question, previous):
+            groups = re.findall(pattern, text, re.I)
+            matches = [ref for group in groups for ref in re.findall(number, group, re.I)]
+            if matches:
+                sections = dict.fromkeys(re.sub(r"[\s–-]", "", m.upper()) for m in matches)
+                by_section = {d["section"]: d for d in self.docs}
+                docs = [by_section[s] for s in sections if s in by_section]
+                return [dict(d, rank=i+1, score=1.0, match="exact")
+                        for i, d in enumerate(docs[:max(1, min(int(k), 20))])]
+        return self.search(expand(query), method, k)
 
     def bm25(self,query):
         q=tokenize(query); scores=[]

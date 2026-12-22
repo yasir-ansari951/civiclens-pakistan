@@ -1,8 +1,9 @@
+from benchmark import build
 from pathlib import Path
 import shutil,json
-from language import NOTES
+
+build()
 raw=json.loads(Path('data/legal_chunks.json').read_text(encoding='utf8'))
-for d in raw['documents']: d['ru']=NOTES[d['section']][1]
 Path('static/articles.json').write_text(json.dumps(raw['documents']),encoding='utf8')
 for p in Path('static').iterdir():shutil.copy(p,'public')
 p=Path('public/index.html')

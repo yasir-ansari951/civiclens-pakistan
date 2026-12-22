@@ -4,12 +4,13 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from config import PORT, ROOT, GEMINI_API_KEY
 from retrieval import RETRIEVER, Retriever
 from generation import answer
-from language import expand,localize
+from language import localize
 
 DB=ROOT/'workspace.sqlite3'
 CSV=ROOT/'artifacts'/'evaluation_results.csv'
 AI=bool(GEMINI_API_KEY and not GEMINI_API_KEY.startswith('put_your'))
 ASSETS={'/articles.json':('articles.json','application/json'),'/':('index.html','text/html'),'/app.js':('app.js','application/javascript'),'/style.css':('style.css','text/css')}
+ASSETS.update({"/live.json":("live.json","application/json"),"/live.csv":("live.csv","text/csv")})
 
 def extract(name,raw):
     suffix=name.lower().split('.')[-1]
@@ -81,11 +82,9 @@ def route(path,b):
                 engine=Retriever(json.loads(row[0]))
             method='bm25' if fid else b.get('method','bm25')
             prev=next((t['query'] for t in reversed(item['turns']) if t['file']==fid),'')
-            query=q
-            if prev and b.get('follow'):
-                query=q+' '+q+' '+prev
+            previous=prev if b.get('follow') else ''
             lang=b.get('lang','en')
-            results=localize(engine.search(expand(query) if not fid else query,method,b.get('k',5)),lang)
+            results=localize(engine.chat_search(q, previous, method, b.get('k',5)),lang)
             msg=notice=None
             if path=='/api/ask' and results and AI:
                 msg,notice=answer(q,results,prev if b.get('follow') else '',lang)

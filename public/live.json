@@ -1,0 +1,282 @@
+[
+  {
+    "query_id": "B01",
+    "query": "Does the Constitution cover pollution and clean air?",
+    "method": "English",
+    "top_ids": "PK-CONST-A9A | PK-CONST-A2A | PK-CONST-A1 | PK-CONST-A5 | PK-CONST-A6",
+    "relevant_ids": "PK-CONST-A9A"
+  },
+  {
+    "query_id": "B01",
+    "query": "Saaf mahol mera haq hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A9A",
+    "relevant_ids": "PK-CONST-A9A"
+  },
+  {
+    "query_id": "B02",
+    "query": "How soon after arrest must I see a magistrate?",
+    "method": "English",
+    "top_ids": "PK-CONST-A10 | PK-CONST-A184 | PK-CONST-A77 | PK-CONST-A5 | PK-CONST-A3",
+    "relevant_ids": "PK-CONST-A10"
+  },
+  {
+    "query_id": "B02",
+    "query": "Giraftari ke baad peshi kab hoti hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A10",
+    "relevant_ids": "PK-CONST-A10"
+  },
+  {
+    "query_id": "B03",
+    "query": "Can I expect a fair hearing on criminal charges?",
+    "method": "English",
+    "top_ids": "PK-CONST-A10A",
+    "relevant_ids": "PK-CONST-A10A"
+  },
+  {
+    "query_id": "B03",
+    "query": "Munsifana samaat ka haq kis ko hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A10A",
+    "relevant_ids": "PK-CONST-A10A"
+  },
+  {
+    "query_id": "B04",
+    "query": "Can someone force me to work?",
+    "method": "English",
+    "top_ids": "PK-CONST-A11 | PK-CONST-A3 | PK-CONST-A8 | PK-CONST-A6",
+    "relevant_ids": "PK-CONST-A11"
+  },
+  {
+    "query_id": "B04",
+    "query": "Jabri mazdoori ki ijazat hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A11",
+    "relevant_ids": "PK-CONST-A11"
+  },
+  {
+    "query_id": "B05",
+    "query": "Can someone face punishment twice for one offence?",
+    "method": "English",
+    "top_ids": "PK-CONST-A13 | PK-CONST-A12 | PK-CONST-A26",
+    "relevant_ids": "PK-CONST-A13"
+  },
+  {
+    "query_id": "B05",
+    "query": "Aik jurm ki saza dobara mil sakti hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A13",
+    "relevant_ids": "PK-CONST-A13"
+  },
+  {
+    "query_id": "B06",
+    "query": "Does the law protect privacy at home?",
+    "method": "English",
+    "top_ids": "PK-CONST-A14 | PK-CONST-A35 | PK-CONST-A24 | PK-CONST-A9 | PK-CONST-A77",
+    "relevant_ids": "PK-CONST-A14"
+  },
+  {
+    "query_id": "B06",
+    "query": "Ghar ki raazdari ka kya haq hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A14",
+    "relevant_ids": "PK-CONST-A14"
+  },
+  {
+    "query_id": "B07",
+    "query": "May I settle in another province?",
+    "method": "English",
+    "top_ids": "PK-CONST-A15",
+    "relevant_ids": "PK-CONST-A15"
+  },
+  {
+    "query_id": "B07",
+    "query": "Doosray soobay mein rehna mumkin hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A1 | PK-CONST-A15",
+    "relevant_ids": "PK-CONST-A15"
+  },
+  {
+    "query_id": "B08",
+    "query": "Can citizens hold a peaceful rally?",
+    "method": "English",
+    "top_ids": "PK-CONST-A16 | PK-CONST-A23 | PK-CONST-A40 | PK-CONST-A28 | PK-CONST-A19",
+    "relevant_ids": "PK-CONST-A16"
+  },
+  {
+    "query_id": "B08",
+    "query": "Kya puraman jalsa kar sakte hain?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A16",
+    "relevant_ids": "PK-CONST-A16"
+  },
+  {
+    "query_id": "B09",
+    "query": "Can workers form unions?",
+    "method": "English",
+    "top_ids": "PK-CONST-A17 | PK-CONST-A32 | PK-CONST-A2A",
+    "relevant_ids": "PK-CONST-A17"
+  },
+  {
+    "query_id": "B09",
+    "query": "Mazdoor union bana sakte hain?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A17",
+    "relevant_ids": "PK-CONST-A17"
+  },
+  {
+    "query_id": "B10",
+    "query": "Can I open my own shop?",
+    "method": "English",
+    "top_ids": "PK-CONST-A18 | PK-CONST-A21 | PK-CONST-A22",
+    "relevant_ids": "PK-CONST-A18"
+  },
+  {
+    "query_id": "B10",
+    "query": "Apni dukan kholne ka haq hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A18",
+    "relevant_ids": "PK-CONST-A18"
+  },
+  {
+    "query_id": "B11",
+    "query": "What limits apply to the press?",
+    "method": "English",
+    "top_ids": "PK-CONST-A19 | PK-CONST-A22 | PK-CONST-A10",
+    "relevant_ids": "PK-CONST-A19"
+  },
+  {
+    "query_id": "B11",
+    "query": "Sahafat ki azadi ki had kya hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A19",
+    "relevant_ids": "PK-CONST-A19"
+  },
+  {
+    "query_id": "B12",
+    "query": "Can I access government records?",
+    "method": "English",
+    "top_ids": "PK-CONST-A19A | PK-CONST-A32 | PK-CONST-A26 | PK-CONST-A10",
+    "relevant_ids": "PK-CONST-A19A"
+  },
+  {
+    "query_id": "B12",
+    "query": "Sarkari maloomat mil sakti hain?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A19A",
+    "relevant_ids": "PK-CONST-A19A"
+  },
+  {
+    "query_id": "B13",
+    "query": "Can I practise my faith freely?",
+    "method": "English",
+    "top_ids": "PK-CONST-A20 | PK-CONST-A2 | PK-CONST-A22 | PK-CONST-A21",
+    "relevant_ids": "PK-CONST-A20"
+  },
+  {
+    "query_id": "B13",
+    "query": "Apne mazhab ki ibadat ki ijazat hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A2 | PK-CONST-A20 | PK-CONST-A22 | PK-CONST-A21",
+    "relevant_ids": "PK-CONST-A20"
+  },
+  {
+    "query_id": "B14",
+    "query": "Does compulsory acquisition require compensation?",
+    "method": "English",
+    "top_ids": "PK-CONST-A24 | PK-CONST-A4 | PK-CONST-A25A | PK-CONST-A37",
+    "relevant_ids": "PK-CONST-A24"
+  },
+  {
+    "query_id": "B14",
+    "query": "Zameen lene par muawza milta hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A24 | PK-CONST-A23",
+    "relevant_ids": "PK-CONST-A24"
+  },
+  {
+    "query_id": "B15",
+    "query": "Which children qualify for compulsory education?",
+    "method": "English",
+    "top_ids": "PK-CONST-A25A | PK-CONST-A37 | PK-CONST-A22 | PK-CONST-A25 | PK-CONST-A35",
+    "relevant_ids": "PK-CONST-A25A"
+  },
+  {
+    "query_id": "B15",
+    "query": "Muft taleem kis umar tak hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A25A | PK-CONST-A22 | PK-CONST-A37",
+    "relevant_ids": "PK-CONST-A25A"
+  },
+  {
+    "query_id": "B16",
+    "query": "Are government jobs protected against discrimination?",
+    "method": "English",
+    "top_ids": "PK-CONST-A27 | PK-CONST-A32 | PK-CONST-A25 | PK-CONST-A13 | PK-CONST-A26",
+    "relevant_ids": "PK-CONST-A27"
+  },
+  {
+    "query_id": "B16",
+    "query": "Sarkari naukri mein imtiaz jaiz hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A19A | PK-CONST-A27 | PK-CONST-A25",
+    "relevant_ids": "PK-CONST-A27"
+  },
+  {
+    "query_id": "B17",
+    "query": "Can people preserve their own language?",
+    "method": "English",
+    "top_ids": "PK-CONST-A28 | PK-CONST-A21 | PK-CONST-A22 | PK-CONST-A20 | PK-CONST-A5",
+    "relevant_ids": "PK-CONST-A28"
+  },
+  {
+    "query_id": "B17",
+    "query": "Apni zaban aur saqafat ka tahaffuz kaise karein?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A28",
+    "relevant_ids": "PK-CONST-A28"
+  },
+  {
+    "query_id": "B18",
+    "query": "What is the policy on local government?",
+    "method": "English",
+    "top_ids": "PK-CONST-A32 | PK-CONST-A30 | PK-CONST-A29 | PK-CONST-A7 | PK-CONST-A40",
+    "relevant_ids": "PK-CONST-A32"
+  },
+  {
+    "query_id": "B18",
+    "query": "Baldiyati idaron mein kis ki numaindagi hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A32 | PK-CONST-A7",
+    "relevant_ids": "PK-CONST-A32"
+  },
+  {
+    "query_id": "B19",
+    "query": "How are minority interests protected?",
+    "method": "English",
+    "top_ids": "PK-CONST-A36 | PK-CONST-A27",
+    "relevant_ids": "PK-CONST-A36"
+  },
+  {
+    "query_id": "B19",
+    "query": "Aqliyaton ke huqooq ki hifazat kaun karega?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A36",
+    "relevant_ids": "PK-CONST-A36"
+  },
+  {
+    "query_id": "B20",
+    "query": "Which court hears disputes between governments?",
+    "method": "English",
+    "top_ids": "PK-CONST-A175E | PK-CONST-A184 | PK-CONST-A40 | PK-CONST-A7",
+    "relevant_ids": "PK-CONST-A175E"
+  },
+  {
+    "query_id": "B20",
+    "query": "Do soobai hukoomaton ka tanaza kaun sunta hai?",
+    "method": "Roman Urdu",
+    "top_ids": "PK-CONST-A175E | PK-CONST-A184 | PK-CONST-A40",
+    "relevant_ids": "PK-CONST-A175E"
+  }
+]

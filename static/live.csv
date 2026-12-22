@@ -1,0 +1,41 @@
+query_id,query,method,top_ids,relevant_ids
+B01,Does the Constitution cover pollution and clean air?,English,PK-CONST-A9A | PK-CONST-A2A | PK-CONST-A1 | PK-CONST-A5 | PK-CONST-A6,PK-CONST-A9A
+B01,Saaf mahol mera haq hai?,Roman Urdu,PK-CONST-A9A,PK-CONST-A9A
+B02,How soon after arrest must I see a magistrate?,English,PK-CONST-A10 | PK-CONST-A184 | PK-CONST-A77 | PK-CONST-A5 | PK-CONST-A3,PK-CONST-A10
+B02,Giraftari ke baad peshi kab hoti hai?,Roman Urdu,PK-CONST-A10,PK-CONST-A10
+B03,Can I expect a fair hearing on criminal charges?,English,PK-CONST-A10A,PK-CONST-A10A
+B03,Munsifana samaat ka haq kis ko hai?,Roman Urdu,PK-CONST-A10A,PK-CONST-A10A
+B04,Can someone force me to work?,English,PK-CONST-A11 | PK-CONST-A3 | PK-CONST-A8 | PK-CONST-A6,PK-CONST-A11
+B04,Jabri mazdoori ki ijazat hai?,Roman Urdu,PK-CONST-A11,PK-CONST-A11
+B05,Can someone face punishment twice for one offence?,English,PK-CONST-A13 | PK-CONST-A12 | PK-CONST-A26,PK-CONST-A13
+B05,Aik jurm ki saza dobara mil sakti hai?,Roman Urdu,PK-CONST-A13,PK-CONST-A13
+B06,Does the law protect privacy at home?,English,PK-CONST-A14 | PK-CONST-A35 | PK-CONST-A24 | PK-CONST-A9 | PK-CONST-A77,PK-CONST-A14
+B06,Ghar ki raazdari ka kya haq hai?,Roman Urdu,PK-CONST-A14,PK-CONST-A14
+B07,May I settle in another province?,English,PK-CONST-A15,PK-CONST-A15
+B07,Doosray soobay mein rehna mumkin hai?,Roman Urdu,PK-CONST-A1 | PK-CONST-A15,PK-CONST-A15
+B08,Can citizens hold a peaceful rally?,English,PK-CONST-A16 | PK-CONST-A23 | PK-CONST-A40 | PK-CONST-A28 | PK-CONST-A19,PK-CONST-A16
+B08,Kya puraman jalsa kar sakte hain?,Roman Urdu,PK-CONST-A16,PK-CONST-A16
+B09,Can workers form unions?,English,PK-CONST-A17 | PK-CONST-A32 | PK-CONST-A2A,PK-CONST-A17
+B09,Mazdoor union bana sakte hain?,Roman Urdu,PK-CONST-A17,PK-CONST-A17
+B10,Can I open my own shop?,English,PK-CONST-A18 | PK-CONST-A21 | PK-CONST-A22,PK-CONST-A18
+B10,Apni dukan kholne ka haq hai?,Roman Urdu,PK-CONST-A18,PK-CONST-A18
+B11,What limits apply to the press?,English,PK-CONST-A19 | PK-CONST-A22 | PK-CONST-A10,PK-CONST-A19
+B11,Sahafat ki azadi ki had kya hai?,Roman Urdu,PK-CONST-A19,PK-CONST-A19
+B12,Can I access government records?,English,PK-CONST-A19A | PK-CONST-A32 | PK-CONST-A26 | PK-CONST-A10,PK-CONST-A19A
+B12,Sarkari maloomat mil sakti hain?,Roman Urdu,PK-CONST-A19A,PK-CONST-A19A
+B13,Can I practise my faith freely?,English,PK-CONST-A20 | PK-CONST-A2 | PK-CONST-A22 | PK-CONST-A21,PK-CONST-A20
+B13,Apne mazhab ki ibadat ki ijazat hai?,Roman Urdu,PK-CONST-A2 | PK-CONST-A20 | PK-CONST-A22 | PK-CONST-A21,PK-CONST-A20
+B14,Does compulsory acquisition require compensation?,English,PK-CONST-A24 | PK-CONST-A4 | PK-CONST-A25A | PK-CONST-A37,PK-CONST-A24
+B14,Zameen lene par muawza milta hai?,Roman Urdu,PK-CONST-A24 | PK-CONST-A23,PK-CONST-A24
+B15,Which children qualify for compulsory education?,English,PK-CONST-A25A | PK-CONST-A37 | PK-CONST-A22 | PK-CONST-A25 | PK-CONST-A35,PK-CONST-A25A
+B15,Muft taleem kis umar tak hai?,Roman Urdu,PK-CONST-A25A | PK-CONST-A22 | PK-CONST-A37,PK-CONST-A25A
+B16,Are government jobs protected against discrimination?,English,PK-CONST-A27 | PK-CONST-A32 | PK-CONST-A25 | PK-CONST-A13 | PK-CONST-A26,PK-CONST-A27
+B16,Sarkari naukri mein imtiaz jaiz hai?,Roman Urdu,PK-CONST-A19A | PK-CONST-A27 | PK-CONST-A25,PK-CONST-A27
+B17,Can people preserve their own language?,English,PK-CONST-A28 | PK-CONST-A21 | PK-CONST-A22 | PK-CONST-A20 | PK-CONST-A5,PK-CONST-A28
+B17,Apni zaban aur saqafat ka tahaffuz kaise karein?,Roman Urdu,PK-CONST-A28,PK-CONST-A28
+B18,What is the policy on local government?,English,PK-CONST-A32 | PK-CONST-A30 | PK-CONST-A29 | PK-CONST-A7 | PK-CONST-A40,PK-CONST-A32
+B18,Baldiyati idaron mein kis ki numaindagi hai?,Roman Urdu,PK-CONST-A32 | PK-CONST-A7,PK-CONST-A32
+B19,How are minority interests protected?,English,PK-CONST-A36 | PK-CONST-A27,PK-CONST-A36
+B19,Aqliyaton ke huqooq ki hifazat kaun karega?,Roman Urdu,PK-CONST-A36,PK-CONST-A36
+B20,Which court hears disputes between governments?,English,PK-CONST-A175E | PK-CONST-A184 | PK-CONST-A40 | PK-CONST-A7,PK-CONST-A175E
+B20,Do soobai hukoomaton ka tanaza kaun sunta hai?,Roman Urdu,PK-CONST-A175E | PK-CONST-A184 | PK-CONST-A40,PK-CONST-A175E
