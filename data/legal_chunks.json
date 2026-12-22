@@ -1,0 +1,165 @@
+{
+  "dataset_name": "CivicLens Pakistan Constitutional Snapshot",
+  "dataset_version": "official-source snapshot dated 2024-10-24",
+  "jurisdiction": "Pakistan (federal constitution)",
+  "source_title": "Constitution of the Islamic Republic of Pakistan (Thirteenth Edition)",
+  "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+  "source_owner": "Pakistan Code, Ministry of Law and Justice, Government of Pakistan",
+  "source_notice": "Snapshot: Constitution text amended through the Twenty-sixth Amendment, dated 24 October 2024. Portal content can be under review; consult Gazette material where uncertain. Bundled passages are project-written summaries, not verbatim statutory text or a current-law guarantee.",
+  "documents": [
+    {
+      "id": "PK-CONST-A10A",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 10A — Right to fair trial",
+      "section": "10A",
+      "text": "For decisions about civil rights and obligations, and for criminal charges, a person is entitled to a fair trial and due process.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "11",
+      "topic": "fair trial",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A11",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 11 — Slavery, forced labour, etc., prohibited",
+      "section": "11",
+      "text": "The Article prohibits slavery, forced labour and trafficking in human beings, and bars laws that would introduce slavery.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "11",
+      "topic": "forced labour",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A14",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 14 — Inviolability of dignity of man, etc.",
+      "section": "14",
+      "text": "The Article protects human dignity and, subject to law, privacy of the home; it also prohibits torture used to extract evidence.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "12",
+      "topic": "dignity privacy torture",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A15",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 15 — Freedom of movement, etc.",
+      "section": "15",
+      "text": "Citizens have a right to move, enter, reside and settle across Pakistan, subject to reasonable restrictions imposed by law in the public interest.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "12",
+      "topic": "movement residence",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A16",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 16 — Freedom of assembly",
+      "section": "16",
+      "text": "Citizens may assemble peacefully and without arms, subject to reasonable legal restrictions made for public order.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "12",
+      "topic": "assembly peaceful",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A18",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 18 — Freedom of trade, business or profession",
+      "section": "18",
+      "text": "Citizens may pursue lawful professions, occupations, trades and businesses subject to qualifications and regulations in law, including licensing.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "13",
+      "topic": "profession trade business licensing",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A19",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 19 — Freedom of speech, etc.",
+      "section": "19",
+      "text": "The Article protects citizens’ speech and expression and press freedom, subject to the reasonable restrictions and grounds set out in the Article.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "13",
+      "topic": "speech expression press",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A19A",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 19A — Right to information",
+      "section": "19A",
+      "text": "Citizens have a right to access information on matters of public importance, subject to legal regulation and reasonable restrictions.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "13",
+      "topic": "information access public",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A23",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 23 — Provision as to property",
+      "section": "23",
+      "text": "Citizens may acquire, hold and dispose of property in Pakistan, subject to the Constitution and reasonable public-interest restrictions imposed by law.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "15",
+      "topic": "property",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A25",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 25 — Equality of citizens",
+      "section": "25",
+      "text": "The Article sets out equality before law and equal legal protection, prohibits sex discrimination, and allows special State measures for women and children.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "15",
+      "topic": "equality discrimination women children",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A25A",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 25A — Right to education",
+      "section": "25A",
+      "text": "The Article directs the State to provide free, compulsory education to children aged five through sixteen as provided by law.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "15",
+      "topic": "education children school",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A77",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 77 — Tax to be levied by law only",
+      "section": "77",
+      "text": "Federal taxation must have authority under an Act of Parliament.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "46",
+      "topic": "tax parliament",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A175",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 175 — Establishment and jurisdiction of courts",
+      "section": "175",
+      "text": "The Constitution establishes the Supreme Court and High Courts, and says courts exercise only jurisdiction granted by the Constitution or law.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "91",
+      "topic": "courts jurisdiction",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    },
+    {
+      "id": "PK-CONST-A184",
+      "law": "Constitution of Pakistan",
+      "citation": "Article 184 — Original jurisdiction of Supreme Court",
+      "section": "184",
+      "text": "The Article gives the Supreme Court original jurisdiction over disputes between two or more governments, defined here as federal and provincial governments.",
+      "source_url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+      "printed_page": "99",
+      "topic": "supreme court federal provincial government dispute",
+      "text_type": "Project-written plain-language summary; not verbatim legal text"
+    }
+  ]
+}

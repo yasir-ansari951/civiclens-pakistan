@@ -1,0 +1,5 @@
+Fictional workshop notes for the CivicLens upload demonstration
+
+The research workshop takes place in Room B12 at the campus library.
+The workshop begins at 10 am on Wednesday. Participants should bring a laptop.
+The first activity compares keyword search with semantic retrieval.

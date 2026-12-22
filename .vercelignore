@@ -1,0 +1,7 @@
+.env*
+.git
+.github
+workspace.sqlite3*
+__pycache__
+*.bat
+docs

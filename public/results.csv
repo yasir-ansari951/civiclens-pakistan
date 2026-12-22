@@ -1,0 +1,61 @@
+query_id,query,method,top_ids,relevant_ids,recall@5,precision@5,mrr@5,ndcg@5
+Q01,What protection is available to somebody facing a criminal accusation?,bm25,PK-CONST-A10A | PK-CONST-A25,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q01,What protection is available to somebody facing a criminal accusation?,dense,PK-CONST-A10A | PK-CONST-A14 | PK-CONST-A25 | PK-CONST-A19 | PK-CONST-A16,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q01,What protection is available to somebody facing a criminal accusation?,hybrid,PK-CONST-A10A | PK-CONST-A25 | PK-CONST-A14 | PK-CONST-A19 | PK-CONST-A16,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q02,How should a dispute about someone's legal rights be handled fairly?,bm25,PK-CONST-A10A | PK-CONST-A184 | PK-CONST-A16 | PK-CONST-A19A | PK-CONST-A25,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q02,How should a dispute about someone's legal rights be handled fairly?,dense,PK-CONST-A10A | PK-CONST-A184 | PK-CONST-A25 | PK-CONST-A16 | PK-CONST-A18,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q02,How should a dispute about someone's legal rights be handled fairly?,hybrid,PK-CONST-A10A | PK-CONST-A184 | PK-CONST-A16 | PK-CONST-A25 | PK-CONST-A19A,PK-CONST-A10A,1.0,0.2,1.0,1.0
+Q03,Could an employer force someone to work against their will?,bm25,,PK-CONST-A11,0.0,0.0,0.0,0.0
+Q03,Could an employer force someone to work against their will?,dense,PK-CONST-A11 | PK-CONST-A18 | PK-CONST-A25A | PK-CONST-A16 | PK-CONST-A14,PK-CONST-A11,1.0,0.2,1.0,1.0
+Q03,Could an employer force someone to work against their will?,hybrid,PK-CONST-A11 | PK-CONST-A18 | PK-CONST-A25A | PK-CONST-A16 | PK-CONST-A14,PK-CONST-A11,1.0,0.2,1.0,1.0
+Q04,Can investigators hurt a suspect while questioning them?,bm25,,PK-CONST-A14,0.0,0.0,0.0,0.0
+Q04,Can investigators hurt a suspect while questioning them?,dense,PK-CONST-A14 | PK-CONST-A11 | PK-CONST-A10A | PK-CONST-A25 | PK-CONST-A175,PK-CONST-A14,1.0,0.2,1.0,1.0
+Q04,Can investigators hurt a suspect while questioning them?,hybrid,PK-CONST-A14 | PK-CONST-A11 | PK-CONST-A10A | PK-CONST-A25 | PK-CONST-A175,PK-CONST-A14,1.0,0.2,1.0,1.0
+Q05,Does the Constitution protect what happens inside someone's house?,bm25,PK-CONST-A175 | PK-CONST-A23,PK-CONST-A14,0.0,0.0,0.0,0.0
+Q05,Does the Constitution protect what happens inside someone's house?,dense,PK-CONST-A14 | PK-CONST-A25 | PK-CONST-A18 | PK-CONST-A19 | PK-CONST-A16,PK-CONST-A14,1.0,0.2,1.0,1.0
+Q05,Does the Constitution protect what happens inside someone's house?,hybrid,PK-CONST-A175 | PK-CONST-A23 | PK-CONST-A14 | PK-CONST-A25 | PK-CONST-A18,PK-CONST-A14,1.0,0.2,0.3333333333333333,0.5
+Q06,Can a Pakistani move to and live in another province?,bm25,PK-CONST-A15,PK-CONST-A15,1.0,0.2,1.0,1.0
+Q06,Can a Pakistani move to and live in another province?,dense,PK-CONST-A15 | PK-CONST-A23 | PK-CONST-A25A | PK-CONST-A184 | PK-CONST-A18,PK-CONST-A15,1.0,0.2,1.0,1.0
+Q06,Can a Pakistani move to and live in another province?,hybrid,PK-CONST-A15 | PK-CONST-A23 | PK-CONST-A25A | PK-CONST-A184 | PK-CONST-A18,PK-CONST-A15,1.0,0.2,1.0,1.0
+Q07,May people hold an unarmed public protest?,bm25,PK-CONST-A23 | PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A15,PK-CONST-A16,1.0,0.2,0.3333333333333333,0.5
+Q07,May people hold an unarmed public protest?,dense,PK-CONST-A16 | PK-CONST-A19 | PK-CONST-A19A | PK-CONST-A15 | PK-CONST-A25,PK-CONST-A16,1.0,0.2,1.0,1.0
+Q07,May people hold an unarmed public protest?,hybrid,PK-CONST-A16 | PK-CONST-A19A | PK-CONST-A15 | PK-CONST-A23 | PK-CONST-A19,PK-CONST-A16,1.0,0.2,1.0,1.0
+Q08,Do citizens have a right to choose a career or run a shop?,bm25,PK-CONST-A19A | PK-CONST-A15 | PK-CONST-A19 | PK-CONST-A77 | PK-CONST-A25,PK-CONST-A18,0.0,0.0,0.0,0.0
+Q08,Do citizens have a right to choose a career or run a shop?,dense,PK-CONST-A18 | PK-CONST-A19 | PK-CONST-A23 | PK-CONST-A19A | PK-CONST-A15,PK-CONST-A18,1.0,0.2,1.0,1.0
+Q08,Do citizens have a right to choose a career or run a shop?,hybrid,PK-CONST-A19A | PK-CONST-A19 | PK-CONST-A15 | PK-CONST-A25 | PK-CONST-A77,PK-CONST-A18,0.0,0.0,0.0,0.0
+Q09,Can newspapers publish criticism of government?,bm25,PK-CONST-A184,PK-CONST-A19,0.0,0.0,0.0,0.0
+Q09,Can newspapers publish criticism of government?,dense,PK-CONST-A19 | PK-CONST-A19A | PK-CONST-A18 | PK-CONST-A16 | PK-CONST-A77,PK-CONST-A19,1.0,0.2,1.0,1.0
+Q09,Can newspapers publish criticism of government?,hybrid,PK-CONST-A184 | PK-CONST-A19 | PK-CONST-A19A | PK-CONST-A18 | PK-CONST-A16,PK-CONST-A19,1.0,0.2,0.5,0.6309297535714575
+Q10,Can people request records about a matter that affects everyone?,bm25,PK-CONST-A10A,PK-CONST-A19A,0.0,0.0,0.0,0.0
+Q10,Can people request records about a matter that affects everyone?,dense,PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A10A | PK-CONST-A25 | PK-CONST-A19,PK-CONST-A19A,1.0,0.2,1.0,1.0
+Q10,Can people request records about a matter that affects everyone?,hybrid,PK-CONST-A10A | PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A25 | PK-CONST-A19,PK-CONST-A19A,1.0,0.2,0.5,0.6309297535714575
+Q11,Can someone transfer a home or land to another person?,bm25,PK-CONST-A10A | PK-CONST-A14,PK-CONST-A23,0.0,0.0,0.0,0.0
+Q11,Can someone transfer a home or land to another person?,dense,PK-CONST-A23 | PK-CONST-A15 | PK-CONST-A18 | PK-CONST-A11 | PK-CONST-A10A,PK-CONST-A23,1.0,0.2,1.0,1.0
+Q11,Can someone transfer a home or land to another person?,hybrid,PK-CONST-A10A | PK-CONST-A14 | PK-CONST-A23 | PK-CONST-A15 | PK-CONST-A18,PK-CONST-A23,1.0,0.2,0.3333333333333333,0.5
+Q12,Does the legal system apply equally to ordinary citizens?,bm25,PK-CONST-A25 | PK-CONST-A19 | PK-CONST-A16 | PK-CONST-A19A,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q12,Does the legal system apply equally to ordinary citizens?,dense,PK-CONST-A25 | PK-CONST-A10A | PK-CONST-A18 | PK-CONST-A16 | PK-CONST-A14,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q12,Does the legal system apply equally to ordinary citizens?,hybrid,PK-CONST-A25 | PK-CONST-A16 | PK-CONST-A19A | PK-CONST-A19 | PK-CONST-A10A,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q13,Can a woman be excluded from a position only because of sex?,bm25,PK-CONST-A25 | PK-CONST-A77 | PK-CONST-A175,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q13,Can a woman be excluded from a position only because of sex?,dense,PK-CONST-A25 | PK-CONST-A18 | PK-CONST-A11 | PK-CONST-A25A | PK-CONST-A10A,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q13,Can a woman be excluded from a position only because of sex?,hybrid,PK-CONST-A25 | PK-CONST-A77 | PK-CONST-A175 | PK-CONST-A18 | PK-CONST-A11,PK-CONST-A25,1.0,0.2,1.0,1.0
+Q14,Is the government responsible for school access for young people?,bm25,PK-CONST-A19A | PK-CONST-A25A | PK-CONST-A184,PK-CONST-A25A,1.0,0.2,0.5,0.6309297535714575
+Q14,Is the government responsible for school access for young people?,dense,PK-CONST-A25A | PK-CONST-A19A | PK-CONST-A25 | PK-CONST-A10A | PK-CONST-A11,PK-CONST-A25A,1.0,0.2,1.0,1.0
+Q14,Is the government responsible for school access for young people?,hybrid,PK-CONST-A19A | PK-CONST-A25A | PK-CONST-A184 | PK-CONST-A25 | PK-CONST-A10A,PK-CONST-A25A,1.0,0.2,0.5,0.6309297535714575
+Q15,Can the federal government collect money without Parliament approving it?,bm25,PK-CONST-A184 | PK-CONST-A77 | PK-CONST-A16,PK-CONST-A77,1.0,0.2,0.5,0.6309297535714575
+Q15,Can the federal government collect money without Parliament approving it?,dense,PK-CONST-A77 | PK-CONST-A11 | PK-CONST-A19A | PK-CONST-A25A | PK-CONST-A184,PK-CONST-A77,1.0,0.2,1.0,1.0
+Q15,Can the federal government collect money without Parliament approving it?,hybrid,PK-CONST-A77 | PK-CONST-A184 | PK-CONST-A16 | PK-CONST-A11 | PK-CONST-A19A,PK-CONST-A77,1.0,0.2,1.0,1.0
+Q16,What makes a court entitled to hear a case?,bm25,PK-CONST-A10A | PK-CONST-A184,PK-CONST-A175,0.0,0.0,0.0,0.0
+Q16,What makes a court entitled to hear a case?,dense,PK-CONST-A175 | PK-CONST-A184 | PK-CONST-A10A | PK-CONST-A25 | PK-CONST-A18,PK-CONST-A175,1.0,0.2,1.0,1.0
+Q16,What makes a court entitled to hear a case?,hybrid,PK-CONST-A10A | PK-CONST-A184 | PK-CONST-A175 | PK-CONST-A25 | PK-CONST-A18,PK-CONST-A175,1.0,0.2,0.3333333333333333,0.5
+Q17,Where can a province take a case against the federation?,bm25,PK-CONST-A184,PK-CONST-A184,1.0,0.2,1.0,1.0
+Q17,Where can a province take a case against the federation?,dense,PK-CONST-A184 | PK-CONST-A175 | PK-CONST-A10A | PK-CONST-A15 | PK-CONST-A25A,PK-CONST-A184,1.0,0.2,1.0,1.0
+Q17,Where can a province take a case against the federation?,hybrid,PK-CONST-A184 | PK-CONST-A175 | PK-CONST-A10A | PK-CONST-A15 | PK-CONST-A25A,PK-CONST-A184,1.0,0.2,1.0,1.0
+Q18,Who is allowed to ask for material on a public issue?,bm25,PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A23 | PK-CONST-A15,PK-CONST-A19A,1.0,0.2,1.0,1.0
+Q18,Who is allowed to ask for material on a public issue?,dense,PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A15 | PK-CONST-A25A | PK-CONST-A18,PK-CONST-A19A,1.0,0.2,1.0,1.0
+Q18,Who is allowed to ask for material on a public issue?,hybrid,PK-CONST-A19A | PK-CONST-A16 | PK-CONST-A15 | PK-CONST-A23 | PK-CONST-A25A,PK-CONST-A19A,1.0,0.2,1.0,1.0
+Q19,Can the state set rules for a licensed occupation?,bm25,PK-CONST-A19,PK-CONST-A18,0.0,0.0,0.0,0.0
+Q19,Can the state set rules for a licensed occupation?,dense,PK-CONST-A18 | PK-CONST-A19 | PK-CONST-A77 | PK-CONST-A19A | PK-CONST-A16,PK-CONST-A18,1.0,0.2,1.0,1.0
+Q19,Can the state set rules for a licensed occupation?,hybrid,PK-CONST-A19 | PK-CONST-A18 | PK-CONST-A77 | PK-CONST-A19A | PK-CONST-A16,PK-CONST-A18,1.0,0.2,0.5,0.6309297535714575
+Q20,What constitutional protection relates to children's schooling and sex equality?,bm25,PK-CONST-A25 | PK-CONST-A25A,PK-CONST-A25 | PK-CONST-A25A,1.0,0.4,1.0,1.0
+Q20,What constitutional protection relates to children's schooling and sex equality?,dense,PK-CONST-A25 | PK-CONST-A25A | PK-CONST-A10A | PK-CONST-A11 | PK-CONST-A18,PK-CONST-A25 | PK-CONST-A25A,1.0,0.4,1.0,1.0
+Q20,What constitutional protection relates to children's schooling and sex equality?,hybrid,PK-CONST-A25 | PK-CONST-A25A | PK-CONST-A10A | PK-CONST-A11 | PK-CONST-A18,PK-CONST-A25 | PK-CONST-A25A,1.0,0.4,1.0,1.0

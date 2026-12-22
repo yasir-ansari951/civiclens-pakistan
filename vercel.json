@@ -1,0 +1,32 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/civic.py": {
+      "includeFiles": "{data,artifacts}/**",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/service",
+      "destination": "/api/civic"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ],
+  "buildCommand": "python3 build_embeddings.py"
+}

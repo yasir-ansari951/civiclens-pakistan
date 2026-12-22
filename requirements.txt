@@ -1,0 +1,3 @@
+# Core app, BM25, evaluation and Gemini REST calls use Python standard library only.
+# Optional only for ingest_pdf.py:
+pypdf>=5.0.0

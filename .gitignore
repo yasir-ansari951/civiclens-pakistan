@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+*.bundle
+artifacts/*.csv
+workspace.sqlite3*
+.vercel/
+.venv/

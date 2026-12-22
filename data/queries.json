@@ -1,0 +1,22 @@
+[
+ {"id":"Q01","query":"What protection is available to somebody facing a criminal accusation?","relevant_ids":["PK-CONST-A10A"]},
+ {"id":"Q02","query":"How should a dispute about someone's legal rights be handled fairly?","relevant_ids":["PK-CONST-A10A"]},
+ {"id":"Q03","query":"Could an employer force someone to work against their will?","relevant_ids":["PK-CONST-A11"]},
+ {"id":"Q04","query":"Can investigators hurt a suspect while questioning them?","relevant_ids":["PK-CONST-A14"]},
+ {"id":"Q05","query":"Does the Constitution protect what happens inside someone's house?","relevant_ids":["PK-CONST-A14"]},
+ {"id":"Q06","query":"Can a Pakistani move to and live in another province?","relevant_ids":["PK-CONST-A15"]},
+ {"id":"Q07","query":"May people hold an unarmed public protest?","relevant_ids":["PK-CONST-A16"]},
+ {"id":"Q08","query":"Do citizens have a right to choose a career or run a shop?","relevant_ids":["PK-CONST-A18"]},
+ {"id":"Q09","query":"Can newspapers publish criticism of government?","relevant_ids":["PK-CONST-A19"]},
+ {"id":"Q10","query":"Can people request records about a matter that affects everyone?","relevant_ids":["PK-CONST-A19A"]},
+ {"id":"Q11","query":"Can someone transfer a home or land to another person?","relevant_ids":["PK-CONST-A23"]},
+ {"id":"Q12","query":"Does the legal system apply equally to ordinary citizens?","relevant_ids":["PK-CONST-A25"]},
+ {"id":"Q13","query":"Can a woman be excluded from a position only because of sex?","relevant_ids":["PK-CONST-A25"]},
+ {"id":"Q14","query":"Is the government responsible for school access for young people?","relevant_ids":["PK-CONST-A25A"]},
+ {"id":"Q15","query":"Can the federal government collect money without Parliament approving it?","relevant_ids":["PK-CONST-A77"]},
+ {"id":"Q16","query":"What makes a court entitled to hear a case?","relevant_ids":["PK-CONST-A175"]},
+ {"id":"Q17","query":"Where can a province take a case against the federation?","relevant_ids":["PK-CONST-A184"]},
+ {"id":"Q18","query":"Who is allowed to ask for material on a public issue?","relevant_ids":["PK-CONST-A19A"]},
+ {"id":"Q19","query":"Can the state set rules for a licensed occupation?","relevant_ids":["PK-CONST-A18"]},
+ {"id":"Q20","query":"What constitutional protection relates to children's schooling and sex equality?","relevant_ids":["PK-CONST-A25","PK-CONST-A25A"]}
+]
