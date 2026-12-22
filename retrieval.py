@@ -1,6 +1,7 @@
 """BM25 + optional Gemini dense retrieval + reciprocal-rank hybrid fusion."""
 from __future__ import annotations
 import json, math, re
+from time import perf_counter
 from collections import Counter
 from config import DATA_PATH, VECTOR_PATH
 
@@ -31,10 +32,12 @@ class Retriever:
                     self.vectors=v["vectors"]
             except (ValueError,KeyError): pass
 
-    def chat_search(self, question, previous="", method="bm25", k=5):
+    def chat_search(self, question, previous="", method="bm25", k=5, trace=None):
         """Apply chat-specific rules separately from the raw IR benchmark."""
         from language import expand
         query = f"{question} {question} {previous}" if previous else question
+        if trace is not None:
+            trace.update(effective=query, added=[])
         if self.is_upload:
             return self.search(query, "bm25", k)
 
@@ -45,12 +48,48 @@ class Retriever:
             groups = re.findall(pattern, text, re.I)
             matches = [ref for group in groups for ref in re.findall(number, group, re.I)]
             if matches:
+                if trace is not None:
+                    trace.update(exact=True, effective=" ".join(matches))
                 sections = dict.fromkeys(re.sub(r"[\s–-]", "", m.upper()) for m in matches)
                 by_section = {d["section"]: d for d in self.docs}
                 docs = [by_section[s] for s in sections if s in by_section]
                 return [dict(d, rank=i+1, score=1.0, match="exact")
                         for i, d in enumerate(docs[:max(1, min(int(k), 20))])]
-        return self.search(expand(query), method, k)
+        expanded = expand(query).strip()
+        if trace is not None:
+            trace.update(effective=expanded, added=expanded[len(query):].split())
+        return self.search(expanded, method, k)
+
+    def measured(self, *args):
+        trace = {}
+        start = perf_counter()
+        hits = self.chat_search(*args, trace=trace)
+        trace["ms"] = round((perf_counter()-start)*1000, 3)
+        return hits, trace
+
+    def compare(self, question, previous, enabled):
+        from language import expand
+        query = f"{question} {question} {previous}" if previous else question
+        expanded = expand(query).strip()
+        timings, groups = {}, {}
+        def run(name, fn):
+            start = perf_counter()
+            ranking = fn()
+            timings[name] = round((perf_counter()-start)*1000, 3)
+            groups[name] = self.results(ranking, name, 5)
+            return ranking
+        bm = run("bm25", lambda: self.bm25(expanded))
+        reason = "Dense search needs Gemini and a complete index."
+        if enabled and self.vectors:
+            try:
+                dense = run("dense", lambda: self.dense(expanded))
+            except Exception:
+                reason = "Embedding unavailable. Try again later."
+            else:
+                run("hybrid", lambda: self.fuse(bm, dense))
+                reason = ""
+        return dict(groups=groups, ms=timings, effective=expanded, reason=reason)
+
 
     def bm25(self,query):
         q=tokenize(query); scores=[]
@@ -82,14 +121,21 @@ class Retriever:
             den=self.dense(query)
             if method=="dense": ranked=den
             else:
-                # Reciprocal Rank Fusion; robust to BM25 and cosine score scale differences.
-                br={d["id"]:i+1 for i,(d,_) in enumerate(bm) if _>0}; dr={d["id"]:i+1 for i,(d,_) in enumerate(den)}
-                fused=[]
-                for d in self.docs:
-                    score=(1/(60+br[d["id"]]) if d["id"] in br else 0)+(1/(60+dr[d["id"]]) if d["id"] in dr else 0)
-                    fused.append((d,score))
-                ranked=sorted(fused,key=lambda x:x[1],reverse=True)
+                ranked=self.fuse(bm,den)
         else: raise ValueError("method must be bm25, dense, or hybrid")
+        return self.results(ranked,method,k)
+
+    def fuse(self,bm,den):
+        # Reciprocal Rank Fusion; robust to BM25 and cosine score scale differences.
+        br={d["id"]:i+1 for i,(d,_) in enumerate(bm) if _>0}; dr={d["id"]:i+1 for i,(d,_) in enumerate(den)}
+        fused=[]
+        for d in self.docs:
+            score=(1/(60+br[d["id"]]) if d["id"] in br else 0)+(1/(60+dr[d["id"]]) if d["id"] in dr else 0)
+            fused.append((d,score))
+        return sorted(fused,key=lambda x:x[1],reverse=True)
+
+    @staticmethod
+    def results(ranked,method,k):
         return [{**d,"score":round(float(score),6),"rank":i+1} for i,(d,score) in enumerate(ranked[:k]) if (score>0 or method in ("dense","hybrid"))]
 
 RETRIEVER=Retriever()

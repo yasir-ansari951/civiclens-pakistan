@@ -12,6 +12,9 @@ AI=bool(GEMINI_API_KEY and not GEMINI_API_KEY.startswith('put_your'))
 ASSETS={'/articles.json':('articles.json','application/json'),'/':('index.html','text/html'),'/app.js':('app.js','application/javascript'),'/style.css':('style.css','text/css')}
 ASSETS.update({"/live.json":("live.json","application/json"),"/live.csv":("live.csv","text/csv")})
 
+for font in ('inter','playfair-display'):
+    ASSETS[f'/{font}.woff2']=(font+'.woff2','font/woff2')
+
 def extract(name,raw):
     suffix=name.lower().split('.')[-1]
     if suffix=='pdf':
@@ -42,6 +45,11 @@ def extract(name,raw):
     return docs
 
 def route(path,b):
+    if path == '/api/compare':
+        q = b['query'].strip()
+        if not 0 < len(q) <= 2000:
+            raise ValueError("Enter a question up to 2000 characters.")
+        return RETRIEVER.compare(q,b.get("previous","")[:2000],AI)
     key=str(b.get('chat',''))
     with sqlite3.connect(DB) as db:
         if path=='/api/chats':
@@ -84,12 +92,15 @@ def route(path,b):
             prev=next((t['query'] for t in reversed(item['turns']) if t['file']==fid),'')
             previous=prev if b.get('follow') else ''
             lang=b.get('lang','en')
-            results=localize(engine.chat_search(q, previous, method, b.get('k',5)),lang)
+            if "retry" in b:
+                previous=item["turns"][int(b["retry"])].get("previous","")
+            hits,trace=engine.measured(q,previous,method,b.get('k',5))
+            results=localize(hits,lang)
             msg=notice=None
             if path=='/api/ask' and results and AI:
-                msg,notice=answer(q,results,prev if b.get('follow') else '',lang)
+                msg,notice=answer(q,results,previous,lang)
             turn=dict(lang=lang,query=q,file=fid,method=method,results=results,answer=msg,notice=notice,
-                      follow=bool(prev and b.get('follow')))
+                      follow=bool(previous),trace=trace,previous=previous,generate=path=='/api/ask')
             if not key: return turn
             if not item['turns'] and item['title']=='New chat': item['title']=q[:56]
             item['turns'].append(turn)

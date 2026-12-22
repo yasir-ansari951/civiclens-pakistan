@@ -17,6 +17,7 @@ async function hosted(action,payload,upload){
   if(!r.headers.get('content-type')?.includes('application/json'))throw Error('Server unavailable or file too large.');
   const data=await r.json();if(!r.ok)throw Error(data.error);return data;
  }
+ if(action==='compare')return request({method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
  if(payload===null)return request();
  if(action==='chats')return (await storeChat('getAll')).sort((a,b)=>b.updated-a.updated);
  if(action==='new')return {id:crypto.randomUUID(),files:[],turns:[],title:'New chat'};
@@ -31,7 +32,7 @@ async function hosted(action,payload,upload){
  }
  if(['ask','search'].includes(action)){
   const docs=c.files.find(f=>f.id===payload.file)?.docs;
-  const previous=payload.follow?c.turns.filter(t=>t.file===payload.file).at(-1)?.query:'';
+  const previous=payload.retry!==undefined?(c.turns[payload.retry].previous||''):payload.follow?c.turns.filter(t=>t.file===payload.file).at(-1)?.query:'';
   const turn=await request({method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,previous,docs,generate:action==='ask'})});
   if(!c.turns.length&&c.title==='New chat')c.title=turn.query.slice(0,56);
   c.turns.push(turn);

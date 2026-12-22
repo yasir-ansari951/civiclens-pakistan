@@ -62,3 +62,11 @@ Run `python -m unittest -v` from the project root. The offline checks exercise b
 Explicit references such as “Article 19”, “Dafa 25-A” and “Articles 19 and 19A” look up bundled sections directly in citation order. Exact matches receive a fixed score of 1.0 independent of the selected ranker. Unavailable sections are omitted. A new reference overrides the previous one in follow-up mode. Ordinary chat questions use alias expansion. The raw English benchmark bypasses both chat features.
 
 For a broader evaluation, collect independently written Roman Urdu and English questions, include questions outside the collection, and assess citation support separately from ranking quality.
+
+## Research desk controls
+
+Use Ctrl or Command with K to focus the question, J for a new chat or B for the article library. Recent articles and bookmarks are local to the browser. Regenerate adds a fresh answer to history with the original source and follow-up context. Export PDF opens the print dialog. Choose Save as PDF to include ranked evidence and source URLs.
+
+Compare search runs the expanded question without the chat citation shortcut. When configured, Gemini receives that question and any included follow-up context. Dense and hybrid share one query embedding. The hybrid column reports only the extra fusion time. Bars are relative to each column, with a zero baseline or the lowest negative score. The evaluation dashboard's chat median uses timed constitutional searches in saved history, across methods, excluding exact lookups, uploads and answer generation.
+
+Inter and Playfair Display (Latin subsets) and Lucide icons are bundled with their licenses in static and public.

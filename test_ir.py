@@ -76,3 +76,21 @@ class RetrievalTests(unittest.TestCase):
         for directory in ('static', 'public'):
             path = ROOT / directory / 'live.json'
             self.assertEqual(rows, json.loads(path.read_text(encoding='utf8')))
+
+    def test_compare_shared_embedding(self):
+        dense = [(d, 1/(i+1)) for i,d in enumerate(RETRIEVER.docs)]
+        with patch.object(RETRIEVER, 'vectors', {'mock': [1]}), patch.object(
+                RETRIEVER, 'dense', return_value=dense) as model:
+            report = RETRIEVER.compare('taleem', '', True)
+            model.assert_called_once_with('taleem education')
+            self.assertEqual(set(report['ms']), {'bm25','dense','hybrid'})
+            for name, rows in report['groups'].items():
+                self.assertEqual(rows, RETRIEVER.search(report['effective'],name))
+
+    def test_trace_and_offline_comparison(self):
+        hits, trace = RETRIEVER.measured('taleem','','bm25')
+        self.assertEqual(trace['added'], ['education'])
+        self.assertGreaterEqual(trace['ms'], 0)
+        comparison = RETRIEVER.compare('taleem','',False)
+        self.assertEqual(comparison['groups'], {'bm25': hits})
+        self.assertTrue(RETRIEVER.measured('Article 25A')[1]['exact'])

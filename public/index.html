@@ -4,19 +4,19 @@
 <aside>
 <div class="row brand"><b class="logo">☾</b>CivicLens<button id="close" title="Collapse sidebar">◧</button></div>
 <button id="new">＋　New chat</button>
-<button id="library">▤　Article library</button><button id="saved">☆　Saved articles</button><button id="eval">▥　Evaluation</button>
+<button id="library">▤　Article library</button><button id="saved">☆　Saved articles</button><button id="recent"></button><button id="compare"></button><button id="eval">▥　Evaluation</button>
 <input id="filter" type="search" placeholder="Search chats" aria-label="Search chats">
 <h4>Chat history</h4><nav></nav>
-<button id="theme">☼　Light mode</button>
+<small class="shortcuts">Ctrl K · Focus &nbsp; J · New &nbsp; B · Library</small><button id="theme">☼　Light mode</button>
 <div class="row profile"><b class="logo">CL</b><div>Personal workspace<small>Saved in this browser</small></div></div>
 </aside>
 <main>
-<header class="row"><button id="menu" title="Toggle sidebar">☰</button><strong id="title">New chat</strong><select id="lang" aria-label="Language"><option value="en">English</option><option value="ru">Roman Urdu</option></select><small id="status"></small></header>
+<header class="row"><button id="menu" title="Toggle sidebar">☰</button><strong id="title">New chat</strong><button id="export" title="Print or save as PDF"></button><select id="lang" aria-label="Language"><option value="en">English</option><option value="ru">Roman Urdu</option></select><small id="status"></small></header>
 <section id="chat">
-<div id="scroll"><div id="thread"></div></div>
+<div id="scroll" aria-live="polite"><div id="thread"></div></div>
 <div id="bottom">
-<div id="files"></div>
-<form>
+<div id="prompts"></div><div id="files"></div>
+<form id="composer">
 <textarea rows="1" maxlength="2000" dir="auto" placeholder="Ask about the Constitution or attach a document…" aria-label="Message"></textarea>
 <div class="row tools">
 <input hidden type="file" id="upload" accept=".txt,.pdf,.md">
